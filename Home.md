@@ -40,6 +40,10 @@
 Ṟ 1E5E
 Ṯ 1E6E 
 
-### Combining Characters
+### Combining Characters 
 
-combining diacitic: 0331
+◌̱ 0331 combining macron below 
+◌̀ 0300 combining grave 
+◌́ 0301 combining acute  
+◌̈ 0308 combining diaeresis  
+
