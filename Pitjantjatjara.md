@@ -14,3 +14,6 @@
 
 ## Alphabet
 
+```
+a  aa  i  ii  k  l  ḻ  ly  m  n  ṉ  ng  ny  p  r  ṟ  t  ṯ  tj  u  uu  w  y
+```
