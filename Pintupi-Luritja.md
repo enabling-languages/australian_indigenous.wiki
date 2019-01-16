@@ -1,6 +1,6 @@
 **_Requires confirmation_**
 
-
+**langauge name:** Pintupi / Luritja
 **Language code:** piu  
 
 ## Required Characters
