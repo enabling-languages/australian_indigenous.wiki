@@ -5,11 +5,11 @@
 
 |ḻ      |ṉ      |ṟ      |ṯ      |
 |------ |------ |------ |------ |
-|U+xxxx |U+xxxx |U+xxxx |U+xxxx |
+|U+1E3B |U+1E49 |U+1E5F |U+1E6F |
 
 |Ḻ      |Ṉ      |Ṟ      |Ṯ      |
 |------ |------ |------ |------ |
-|U+xxxx |U+xxxx |U+xxxx |U+xxxx |
+|U+1E3A |U+1E48 |U+1E5E |U+1E6E |
 
 
 ## Alphabet
